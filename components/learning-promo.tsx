@@ -34,7 +34,7 @@ export function LearningPromo() {
         </div>
         <Button asChild className="w-full">
           <Link href="https://www.buildfastwithai.com/genai-course" target="_blank">
-            Join the Bootcamp
+            Ads
             <ExternalLink className="ml-2 h-4 w-4" />
           </Link>
         </Button>

@@ -20,7 +20,7 @@ export function Footer() {
         </div>
         <Button asChild variant="ghost" className="gap-1 text-muted-foreground hover:text-primary">
           <Link href="https://www.buildfastwithai.com/genai-course" target="_blank">
-            Join Generative AI Bootcamp
+            Ads
             <ExternalLink className="h-4 w-4" />
           </Link>
         </Button>

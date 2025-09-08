@@ -16,7 +16,7 @@ export function PromoCard() {
         </p>
         <Button asChild>
           <Link href="https://www.buildfastwithai.com/genai-course" target="_blank">
-            Join Bootcamp
+            Ads
             <ExternalLink className="ml-2 h-4 w-4" />
           </Link>
         </Button>

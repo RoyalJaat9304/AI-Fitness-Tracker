@@ -45,7 +45,7 @@ export function Navigation() {
           </nav>
           <Button asChild variant="default" size="sm">
             <Link href="https://www.buildfastwithai.com/genai-course" target="_blank">
-              Join AI Bootcamp
+              Ads
               <ExternalLink className="ml-2 h-4 w-4" />
             </Link>
           </Button>
